@@ -15,7 +15,7 @@ export default function EconomicsSection() {
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", gap: 20 }}>
           <div>
             <div className="section-eyebrow">04 // SELF-SUSTAINING PUBLIC INFRASTRUCTURE</div>
-            <h2 className="section-title">₹1,150 Cr Investment. Pays for Itself by Year 2.</h2>
+            <h2 className="section-title">₹1,150 Cr Investment. Cash-Flow Positive in Year 3.</h2>
             <p className="section-subtitle">
               Zero-bribery automated enforcement, IT-park SaaS, smart parking, and 50-city licensing turn traffic
               operations from a sunk municipal cost into a net-positive civic platform.
